@@ -1,0 +1,66 @@
+Package: c14
+Type: Package
+Title: Tidy Radiocarbon Data
+Version: 0.2.0
+Authors@R: c(
+    person(family = "Roe", 
+        given = "Joe", 
+        email = "joeroe@archaeo.dev",
+        role = c("aut", "cre", "cph"), 
+        comment = c(ORCID = "0000-0002-1011-1244")),
+    person(family = "Huet",
+        given = "Thomas",
+        role = "ctb",
+        email = "thomashuet7@gmail.com",
+        comment = c(ORCID = "0000-0002-1112-6122")),
+    person(family = "Matzig",
+        given = "David",
+        role = "ctb",
+        email = "matzigdavid@gmail.com",
+        comment = c(ORCID = "0000-0001-7349-5401")),
+    person(family = "Schmid",
+        given = "Clemens",
+        role = "ctb",
+        email = "clemens@nevrome.de",
+        comment = c(ORCID = "0000-0003-3448-5715")),
+    person(family = "Seidensticker",
+        given = "Dirk",
+        role = "ctb",
+        email = "dirk.seidensticker@gmail.com",
+        comment = c(ORCID = "0000-0002-8155-7702"))
+    )
+Description: Incorporate radiocarbon dating into a tidy data analysis workflow. 
+    Provides classes and functions for radiocarbon data that fit nicely in 
+    tables and work well with pipes and 'dplyr' verbs. These include direct 
+    support for the most common tasks when working with radiocarbon data—
+    calibrating, summarising, aggregating and plotting radiocarbon dates—as 
+    well as conversion methods for combining specialised methods provided by 
+    other packages ('rcarbon', 'BChron', 'oxcAAR') in the same analysis.
+License: MIT + file LICENSE
+URL: https://c14.joeroe.io, https://github.com/joeroe/c14
+BugReports: https://github.com/joeroe/c14/issues
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports: Rdpack, controller, era (>= 0.4.0), furrr, mathjaxr, methods,
+        pillar, purrr, rlang, stats, stringr, utils, vctrs (>= 0.3.3),
+        zeallot
+Suggests: Bchron, covr, dplyr, ggplot2, knitr, oxcAAR, rcarbon,
+        rmarkdown, roxygen2, spelling, testthat, tibble, tidyr
+Config/Needs/website: dplyr
+RdMacros: Rdpack, mathjaxr
+Config/roxygen2/version: 8.0.0
+VignetteBuilder: knitr
+Language: en-GB
+NeedsCompilation: no
+Packaged: 2026-11-18 07:34:27 UTC; joeroe
+Author: Joe Roe [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0002-1011-1244>),
+  Thomas Huet [ctb] (ORCID: <https://orcid.org/0000-0002-1112-6122>),
+  David Matzig [ctb] (ORCID: <https://orcid.org/0000-0001-7349-5401>),
+  Clemens Schmid [ctb] (ORCID: <https://orcid.org/0000-0003-3448-5715>),
+  Dirk Seidensticker [ctb] (ORCID:
+    <https://orcid.org/0000-0002-8155-7702>)
+Maintainer: Joe Roe <joeroe@archaeo.dev>
+Repository: CRAN
+Date/Publication: 2026-12-12 09:40:16 UTC
